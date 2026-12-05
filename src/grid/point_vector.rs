@@ -3,7 +3,7 @@ use std::{
     ops::{Add, AddAssign, Div, DivAssign, Mul, MulAssign, Neg, Rem, RemAssign, Sub, SubAssign},
 };
 
-use super::{grid_impl::Grid, Direction};
+use super::{Direction, grid_impl::Grid};
 
 #[derive(Debug, Default, Clone, Copy, PartialEq, Eq, Hash)]
 pub struct Vector {
@@ -200,11 +200,7 @@ impl Point {
 
     pub fn manhattan(&self, other: &Point) -> usize {
         fn abs_diff(a: usize, b: usize) -> usize {
-            if a <= b {
-                b - a
-            } else {
-                a - b
-            }
+            if a <= b { b - a } else { a - b }
         }
 
         abs_diff(self.x, other.x) + abs_diff(self.y, other.y)

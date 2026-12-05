@@ -3,7 +3,7 @@ mod grid_impl;
 mod point_vector;
 mod sprite;
 
-pub use direction::{Direction, Turn, EAST, NORTH, SOUTH, WAIT, WEST};
+pub use direction::{Direction, EAST, NORTH, SOUTH, Turn, WAIT, WEST};
 pub use grid_impl::Grid;
 pub use point_vector::{Point, Vector};
 pub use sprite::Sprite;

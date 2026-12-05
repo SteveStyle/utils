@@ -39,11 +39,7 @@ impl<'a, T: Ord, I1: Iterator<Item = T>, I2: Iterator<Item = T>> Iterator
             }
         }
 
-        if match_found {
-            last2
-        } else {
-            None
-        }
+        if match_found { last2 } else { None }
     }
 }
 
