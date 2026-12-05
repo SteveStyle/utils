@@ -101,11 +101,11 @@ pub fn inferred_tag_from_closure(closure: &str) -> String {
 
 #[macro_export]
 macro_rules! time {
-    ($closure:expr) => {{
+    ($closure:expr_2021) => {{
         let __tag = $crate::timer::inferred_tag_from_closure(stringify!($closure));
         $crate::timer::time($closure, &__tag, $crate::timer::DEFAULT_RUNS)
     }};
-    ($closure:expr, $runs:expr $(,)?) => {{
+    ($closure:expr_2021, $runs:expr_2021 $(,)?) => {{
         let __tag = $crate::timer::inferred_tag_from_closure(stringify!($closure));
         $crate::timer::time($closure, &__tag, $runs)
     }};

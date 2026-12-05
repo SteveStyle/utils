@@ -64,7 +64,11 @@ impl<T: Num + Copy> std::ops::Mul<T> for Position<T> {
 
 impl<T: Num + Copy + PartialOrd + ConstOne> Position<T> {
     fn abs_diff(a: T, b: T) -> T {
-        if a > b { a - b } else { b - a }
+        if a > b {
+            a - b
+        } else {
+            b - a
+        }
     }
     pub fn new(x: T, y: T) -> Self {
         Self { x, y }

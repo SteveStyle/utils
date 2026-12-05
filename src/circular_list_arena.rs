@@ -1,6 +1,6 @@
 #![allow(dead_code)]
 
-use std::mem::{MaybeUninit, size_of};
+use std::mem::{size_of, MaybeUninit};
 use std::ptr::NonNull;
 
 use bumpalo::Bump;
